@@ -73,28 +73,5 @@ never: {
  Random: L(`Belum pernah mencoba makanan hanya karena penasaran.
   Belum pernah begadang demi satu series.
   Belum pernah nyasar padahal pakai peta.
-  Belum pernah membeli sesuatu lalu tidak dipakai.`) },
-wyr: L(`Liburan ke pantai | Liburan ke gunung
- Kencan masak di rumah | Kencan coba tempat makan baru
- Bisa baca pikiranku sehari | Bisa mengulang satu hari kita
- Telepon panjang | Surat tulisan tangan
- Hadiah kejutan | Hadiah yang dipilih bersama
- Piknik sore | Jalan malam
- Selalu tepat waktu | Selalu punya cerita lucu`),
-tot: L(`Kopi | Teh
- Pagi | Malam
- Manis | Pedas
- Film | Musik
- Hujan | Cerah
- Motoran | Jalan kaki
- Chat | Telepon
- Kucing | Anjing`),
-photo: L(`Foto tangan kalian membentuk hati.
- Tiru pose poster film romantis.
- Foto bayangan kalian berdua.
- Selfie dengan ekspresi paling jelek.
- Foto benda di sekitar yang mirip pasanganmu.
- Potret candid pasanganmu yang sedang tersenyum.
- Foto sepatu kalian dari atas.
- Ambil foto dengan warna pink atau hijau.`)
+  Belum pernah membeli sesuatu lalu tidak dipakai.`) }
 };
